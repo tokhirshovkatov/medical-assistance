@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Assistance</title>
+    <!-- Favicon -->
+    <link
+      rel="shortcut icon"
+      href="./images/favicon.webp"
+      type="image/x-icon"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/main.css" />
+    <!-- Boxicons -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.4/dist/boxicons.js"
+      integrity="sha512-kWH92pHUC/rcjpSMu19lT+H6TlZwZCAftg9AuSw+AVYSdEKSlXXB8o6g12mg5f+Pj5xO40A7ju2ot/VdodCthw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+  </head>
+  <body>
+    <!-- Header starts -->
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <a href="/" class="header__logo">
+            <img src="./images/logo.svg" alt="logo" class="header__logo-img" />
+          </a>
+
+          <nav class="header__navigation">
+            <ul class="header__navigation-list">
+              <li class="header__navigation-item">
+                <a href="#hero" class="header__navigation-link active"
+                  >Boshlash</a
+                >
+              </li>
+              <li class="header__navigation-item">
+                <a href="#about" class="header__navigation-link"
+                  >Biz haqimizda</a
+                >
+              </li>
+              <li class="header__navigation-item">
+                <a href="#services" class="header__navigation-link"
+                  >Xizmatlar</a
+                >
+              </li>
+              <li class="header__navigation-item">
+                <a href="#contact" class="header__navigation-link"
+                  >Bog'lanish</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <button class="header__button secondary__button">
+            Rejalashtirish
+          </button>
+
+          <!-- Mobile menu -->
+          <box-icon
+            name="menu-alt-right"
+            class="header__mobile-menu"
+          ></box-icon>
+
+          <!-- Mobile menubar -->
+          <div class="header__mobile-menubar">
+            <div class="header__mobile-menubar-header">
+              <a href="/" class="header__mobile-menubar-logo">
+                <img src="./images/logo-white.svg" alt="logo" />
+              </a>
+              <box-icon
+                name="x"
+                color="#fff"
+                class="header__mobile-menubar-close"
+              ></box-icon>
+            </div>
+
+            <a href="#hero" class="header__mobile-menubar-link">Boshlash</a>
+            <a href="#about" class="header__mobile-menubar-link"
+              >Biz haqimizda</a
+            >
+            <a href="#services" class="header__mobile-menubar-link"
+              >Xizmatlar</a
+            >
+            <a href="#contact" class="header__mobile-menubar-link"
+              >Bog'lanish</a
+            >
+            <button class="header__mobile-button white__button">
+              Rejalashtirish
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Header ends -->
+
+    <!-- Main starts -->
+    <main>
+      <!-- Hero starts -->
+      <section class="hero" id="hero">
+        <div class="container">
+          <div class="hero__wrapper">
+            <div class="hero__content">
+              <h3 class="hero__subtitle section__subtitle">
+                Xush kelibsiz, DOCTORCARE 👋
+              </h3>
+              <h1 class="hero__title">
+                Hamma uchun soddalashtirilgan tibbiy xizmat
+              </h1>
+              <p class="hero__description">
+                DoctorCare shifokorlari kasallikning asosiy sababini davolash va
+                uzoq muddatli davolanishni ta'minlash uchun simptomlardan
+                tashqariga chiqadilar.
+              </p>
+              <button class="hero__button primary__button">
+                <box-icon color="#fff" type="logo" name="whatsapp"></box-icon>
+                Maslahatlashish
+              </button>
+            </div>
+
+            <div class="hero__image">
+              <img src="./images/hero-image.png" alt="hero image" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Hero ends -->
+
+      <!-- Stats starts -->
+      <section class="stats" id="stats">
+        <div class="container">
+          <div class="stats__wrapper">
+            <div class="stats__item">
+              <h2 class="stats__title">+3.500</h2>
+              <p class="stats__description">Bemorlar davolanadi</p>
+            </div>
+
+            <hr class="stats__separator" />
+
+            <div class="stats__item">
+              <h2 class="stats__title">+15</h2>
+              <p class="stats__description">Mutaxassislar mavjud</p>
+            </div>
+
+            <hr class="stats__separator" />
+
+            <div class="stats__item">
+              <h2 class="stats__title">+10</h2>
+              <p class="stats__description">Tibbiy xizmatlar</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Stats ends -->
+
+      <!-- Services starts -->
+      <section class="services" id="services">
+        <div class="container">
+          <div class="services__wrapper">
+            <div class="services__content">
+              <h3 class="services__subtitle section__subtitle">Xizmatlar</h3>
+              <h2 class="services__title section__title">
+                Qanday qilib o'zingizni yaxshi his qilishingizga yordam bera
+                olamiz?
+              </h2>
+            </div>
+
+            <div class="services__cards">
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">
+                  Ovqat hazm qilish muammolari
+                </h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">Gormonal salomatlik</h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">Ruhiy farovonlik</h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">Pediatriya yordami</h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">Otoimmün va yallig'lanish</h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+
+              <div class="services__card">
+                <img src="./images/circle-check.svg" alt="circle check icon" />
+                <h4 class="services__card-title">Yurak salomatligi</h4>
+                <p class="services__card-description">
+                  Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                  oilasiga xizmat ko'rsatishni xohlaydi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Services ends -->
+
+      <!-- About starts -->
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about__wrapper">
+            <div class="about__image">
+              <img src="./images/about-image.png" alt="about image" />
+            </div>
+
+            <div class="about__content">
+              <h3 class="about__subtitle section__subtitle">Biz haqimizda</h3>
+              <h2 class="about__title section__title">
+                Biz kimligimizni va nima uchun mavjudligimizni tushuning
+              </h2>
+              <p class="about__description section__description">
+                Ular juda yumshoq va og'riqli joyni tark etmaydilar. U o'z
+                oilasiga xizmat ko'rsatishni xohlaydi. Ular juda yumshoq va
+                og'riqli joyni tark etmaydilar. U o'z oilasiga xizmat
+                ko'rsatishni xohlaydi. Ular juda yumshoq va og'riqli joyni tark
+                etmaydilar. U o'z oilasiga xizmat ko'rsatishni xohlaydi. Ular
+                juda yumshoq va og'riqli joyni tark etmaydilar. U o'z oilasiga
+                xizmat ko'rsatishni xohlaydi. Ular juda yumshoq va og'riqli
+                joyni tark etmaydilar.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About ends -->
+
+      <!-- Contact starts -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <div class="contact__wrapper">
+            <div class="contact__content">
+              <h2 class="contact__title section__title">
+                Biz bilan bog'lanish!
+              </h2>
+
+              <div class="contact__socials">
+                <div class="contact__social">
+                  <img src="./images/map.svg" alt="map icon" />
+                  <p class="contact__social-text section__description">
+                    R. Amauri Souza, 346
+                  </p>
+                </div>
+                <div class="contact__social">
+                  <img src="./images/mail.svg" alt="mail icon" />
+                  <p class="contact__social-text section__description">
+                    contato@doctorcare.com
+                  </p>
+                </div>
+              </div>
+
+              <button class="contact__button primary__button">
+                <box-icon type="logo" name="whatsapp" color="#fff"></box-icon>
+                Maslahatlashish
+              </button>
+            </div>
+
+            <div class="contact__image">
+              <img src="./images/contact-image.png" alt="contact image" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Contact ends -->
+    </main>
+    <!-- Main ends -->
+
+    <!-- Footer starts -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__left">
+            <img
+              src="./images/logo-white.svg"
+              alt="logo white"
+              class="footer__logo"
+            />
+            <p class="footer__text">©2024 - DoctorCare.</p>
+            <p class="footer__text">Barcha huquqlar himoyalangan.</p>
+          </div>
+
+          <div class="footer__right">
+            <ul class="footer__socials">
+              <li class="footer__social-item">
+                <a href="#" class="footer__social-link">
+                  <img src="./images/instagram.svg" alt="instagram icon" />
+                </a>
+              </li>
+              <li class="footer__social-item">
+                <a href="#" class="footer__social-link">
+                  <img src="./images/facebook.svg" alt="facebook icon" />
+                </a>
+              </li>
+              <li class="footer__social-item">
+                <a href="#" class="footer__social-link">
+                  <img src="./images/youtube.svg" alt="youtube icon" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer ends -->
+
+    <!-- JavaScript -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
